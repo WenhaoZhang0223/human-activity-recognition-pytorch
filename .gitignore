@@ -9,6 +9,7 @@ venv/
 daily+and+sports+activities/
 daily+and+sports+activities.zip
 
+*.pdf
 assignment_prot (1).pdf
 ML & AI report.pdf
 machine_leanrning_ai.R
