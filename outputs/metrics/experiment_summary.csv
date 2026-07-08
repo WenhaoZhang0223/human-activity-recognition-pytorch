@@ -1,0 +1,2 @@
+samples,input_dim,num_classes,selected_model,epochs,patience,limit,smoke,best_regularized_model,best_regularized_run_name,best_regularized_lr,best_regularized_batch_size,best_regularized_weight_decay,best_regularized_best_val_f1,best_regularized_best_val_accuracy,best_regularized_epochs_run
+9120,5625,19,regularized,100,10,,False,regularized,regularized_lr0.001_bs128_wd0.0001,0.001,128,0.0001,0.9863842373359774,0.9865361077111383,31

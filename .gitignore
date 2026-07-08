@@ -7,14 +7,12 @@ venv/
 
 .agents/
 daily+and+sports+activities/
-daily+and+sports+activities.zip
+
 
 assignment_prot (1).pdf
 ML & AI report.pdf
 machine_leanrning_ai.R
 machine_leanrning_ai1.R
 
-outputs/checkpoints/
-outputs/metrics/
-outputs/plots/
+
 outputs/*.pdf

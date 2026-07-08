@@ -1,0 +1,2 @@
+selected_model,accuracy,macro_precision,macro_recall,macro_f1
+regularized,0.9852631578947368,0.9858300762753418,0.9852631578947367,0.9852044998041618
