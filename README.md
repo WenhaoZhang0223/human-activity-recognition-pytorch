@@ -34,7 +34,7 @@ Grid search was performed over learning rate, batch size, and weight decay. The 
 Stronger regularization with `weight_decay=0.001` generally reduced validation performance, suggesting that excessive regularization limited the model's ability to learn useful patterns from the sensor data.
 
 ## Dataset
-
+The dataset is from: https://archive.ics.uci.edu/ml/datasets/Daily+and+Sports+Activities
 The dataset is expected in this local structure:
 
 ```text
